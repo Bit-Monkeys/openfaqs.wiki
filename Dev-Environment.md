@@ -23,3 +23,7 @@ apt-get update
 5) Install Django 
 
 `apt-get -t wheezy-backports install python-django` 
+
+6) Install Git 
+
+`apt-get install git`
