@@ -20,9 +20,9 @@ apt-get update
 
 `apt-get install apache2`
 
-5) Install Django 
+5) Install Django and Python DB Bindings 
 
-`apt-get -t wheezy-backports install python-django` 
+`apt-get -t wheezy-backports install python-django python-mysqldb` 
 
 6) Install Git 
 
