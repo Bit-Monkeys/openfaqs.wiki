@@ -27,3 +27,7 @@ apt-get update
 6) Install Git 
 
 `apt-get install git`
+
+7) Clone Repo 
+
+`git clone git@github.com:levlaz/openfaqs.git`
