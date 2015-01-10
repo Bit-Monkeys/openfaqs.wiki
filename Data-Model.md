@@ -27,10 +27,10 @@
 	* QuestionID int PK 
 	* UserID int FK 
 	* Title varchar(200) 
-	* Question varchar(max) 
+	* QuestionText varchar(max) 
 	* Votes int 
-	* Created datetime 
-	* Modified datetime 
+	* CreatedDate datetime 
+	* ModifiedDate datetime 
 
 
 ## Tag 
@@ -44,13 +44,12 @@
 	* TagID int FK 
 
 ## QuestionComment
-
-	* QuestionCommentID int PK 
+ 
 	* QuestionID int FK 
 	* UserID int FK 
-	* Comment varchar(max) 
-	* Created datetime 
-	* Modified datetime 
+	* Comment textfield(max) 
+	* CreatedTime datetime 
+	* ModifiedTime datetime 
 
 ## Answer 
 
@@ -59,8 +58,8 @@
 	* UserID int FK 
 	* Answer varchar(max) 
 	* Votes int 
-	* Created datetime 
-	* Modified datetime 
+	* CreatedTime datetime 
+	* ModifiedTime datetime 
 
 
 ## AnswerComment 
@@ -82,8 +81,15 @@
 	* Description varchar(50) 
 	* Avatar blob 
 
-## Votes (Logs Votes to prevent double voting)
+	
+## QuestionVotes 
 
-	* UserID int 
-	* QuestionID int 
-	* AnswerID int 
+	* UserID int FK 
+	* QuestionID int FK 
+	* Value int
+	
+## AnswerVotes 
+
+	* UserID int FK 
+	* AnswerID  int FK
+	*Value int
